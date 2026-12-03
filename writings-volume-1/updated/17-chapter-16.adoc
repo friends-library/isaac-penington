@@ -3,13 +3,13 @@
 [.letter-heading]
 To His Father, Sir Isaac Pennington Sr.^
 footnote:[Isaac Penington`'s Father (Sir Isaac Pennington Sr. 1584-1661) was a
-well-known English politician and Puritan Congregationalist who sat on the House of
+well-known English politician and Puritan Congregationalist who sat in the House of
 Commons from 1640 to 1653 and was Lord Mayor of London in 1642 and 1643.
-He was a member of the tribunal that convicted Charles I of treason and executed him,
+He served on the tribunal that convicted Charles I but did not sign his death warrant,
 and afterwards became a prominent member of Oliver Cromwell`'s government.
 With the Restoration of Charles II in 1660,
-Pennington Sr. was tried for high treason and imprisoned in the Tower of London,
-where he died awaiting execution on December 16, 1661.
+Pennington Sr. was sentenced to life imprisonment in the Tower of London,
+where he died in 1661.
 (Isaac Penington Jr. dropped an "`n`" from his name,
 perhaps so as not to be confused with his father.)]
 
@@ -34,7 +34,7 @@ and through prejudice refuse the living testimony of God concerning Christ the R
 in love and pity to your soul, I cannot but say some things to you.
 For who knows whether God may, at length,
 give you repentance to the acknowledgment of the truth,
-and to the disclaiming of the way of error.
+and to the disclaiming of the way of error?
 
 You lay down three reasons why you cannot believe this way to be of God.
 
@@ -831,7 +831,7 @@ As a father watches over his children,
 so do I desire to feel the Lord watching over my soul continually.
 And in his love, care, wise and tender counsel, is my safety, life, and peace.
 And I have never yet repented of either waiting for him or hearkening to him.
-But if I have hearkened at any time to anything else, and mistook his voice,
+But if I have hearkened at any time to anything else, and mistaken his voice,
 and entertained the enemy`'s deceitful appearance
 instead of his pure truth (which it is very easy to do),
 that grievous mistake has proved a matter of loss and sorrow to my soul.
@@ -857,7 +857,7 @@ to approve or disapprove, and that the weighty judgment of the seed be waited fo
 Do not judge, oh do not judge,
 before the light of the day shine in you and give forth the judgment!
 Rather stand and walk in fear and humility, in tenderness of spirit and silence of flesh,
-that the Lord not give you up to a wrong sense and judgment, to the hurt of your souls.
+that the Lord may not give you up to a wrong sense and judgment, to the hurt of your souls.
 And mind your own states, and the experience of life in your own vessels,
 which will keep you pure, precious, and chaste in the eye of the Lord.
 And oh do not meddle with talking about others, which eats out the inward life,
@@ -943,7 +943,7 @@ weapon of war against iniquity and its power.
 And where this life is received, and its power is known, it opposes, wars, and strives,
 until it overcomes.
 
-And, this is what gives the victory and the overcoming: faith in the seed.
+And this is what gives the victory and the overcoming: faith in the seed.
 The seed is felt, the soul is joined to it,
 and faith in it and from it is given to the soul.
 Then faith becomes the leader, the mighty undertaker for the soul,
@@ -980,7 +980,7 @@ so that none of you grow slothful, drowsy, negligent,
 or unfaithful in relation to the great talent which God has put into your hands.
 Let not a veil come over your hearts again, nor let the air thicken,
 and the earthly nature cover the seed, so that he who has power in that earth,
-and over that air, captivate, oppress, entangle, and lead you back from God again.
+and over that air, may captivate, oppress, entangle, and lead you back from God again.
 Oh cry to the Lord to keep the eye open, and the heart single,
 and the soul in the true sense and experience, so that the heavenly voice,
 which drew you out of the earth, may be daily heard,
@@ -1128,7 +1128,7 @@ admonish your brother or sister of his or her evil,
 and watch to be helpful to preserve or restore them.
 And pray to God to direct you how to be helpful to them.
 But it is the bad spirit and nature which is ready to accuse others.
-And even when it has never been so bad and guilty, yet it will be excusing itself,
+And no matter how bad and guilty it is, it will still excuse itself,
 and laying the fault upon others, or remembering some other fault of another,
 when it should be sensible of and ashamed of its own.
 
@@ -1425,7 +1425,7 @@ Can he forget us in anything he does?
 Shall anything hurt us?
 Shall anything come between us and our life,
 between us and his love and tender care over us?
-Though the fig-tree should not blossom, neither there be any fruit on the vine;
+Though the fig-tree should not blossom, and there be no fruit on the vine;
 though the labor of the olive should fail, and the fields yield no food;
 though the flock be cut off from the fold, and there be no herd in the stalls;
 yet should we not rejoice in the Lord, and rejoice in the God of our salvation?
@@ -1602,7 +1602,7 @@ in fear and humility.
 And mark, brother, that in every age God`'s ministers have been despised.
 Moses and all the prophets were despised in their day.
 "`What?`"
-they said "`Has God spoken only by Moses?
+they said, "`Has God spoken only by Moses?
 Has he not spoken also by us?`"
 The apostles were despised in their days by those that
 kept not to the anointing which teaches all things.
@@ -1758,8 +1758,8 @@ being demonstrated and made manifest to our spirits in a higher principle.
 I found my heart in great love drawn to write these things to you;
 and my soul offers breathings to the Lord my God that you may be
 drawn into true unity and fellowship with the spring of eternal life,
-and that you not be led astray from the precious enjoyment of God here,
-or of the salvation of your soul forever.
+and that you may not be led astray from the precious enjoyment of God here,
+or from the salvation of your soul forever.
 The path of life is living,
 and your feet must be guided into it and walk faithfully in it to the end,
 if you desire to sit down in God`'s eternal rest and peace.
@@ -1933,7 +1933,7 @@ Friend,
 Your state and condition have been pretty much with me since I last saw you.
 I am sensible how hard it is for you to give up
 to be reached by the seed and power of life,
-and how readily and easily your ear and heart is opened to another.
+and how readily and easily your ear and heart are opened to another.
 This word of advice has been much in my heart to you this morning:
 Sit down and count the cost of plowing up your field,
 and of searching after the hidden treasure of pure and true wisdom,
@@ -2049,7 +2049,7 @@ And will not his power prevail?
 And where it does prevail, and the good pleasure of God`'s goodness is fulfilled,
 and the work of faith with power,
 is not the name of the Lord Jesus Christ glorified there?
-Read 2 Thess. 1:11-12. and consider.
+Read 2 Thess. 1:11-12 and consider.
 Did Christ overcome the devil in that body of his flesh,
 and shall he not overcome him in the hearts of his children by the power of his Spirit?
 Therefore,
@@ -2096,7 +2096,7 @@ feel the substance, and inherit the substance forever!
 
 "`Flee from idolatry, my dearly beloved,`" said the apostle. 1 Cor. 10:14.
 What idolatry did he mean?
-"`I speak as to wise men,`" said he "`you judge what I say.
+"`I speak as to wise men,`" said he, "`you judge what I say.
 The cup of blessing which we bless, is it not the communion of the blood of Christ?
 The bread which we break, is it not the communion of the body of Christ?`" v. 15-16.
 With regard to the outward cup and bread,
@@ -2402,7 +2402,7 @@ And it being kept down, life and righteousness, even the righteous life, Spirit,
 and power of the Lord Jesus inwardly revealed, will be uppermost and will reign over it.
 And then you will know what it is to be a king and priest to God,
 and to come to the laver at which God`'s priests wash,
-and to the blood with which their right ear, and thumb, and toe, is sprinkled,
+and to the blood with which their right ear, thumb, and toe are sprinkled,
 according to the type and shadow under the law.
 
 Perhaps these words at present may be hard for you.
@@ -2705,7 +2705,7 @@ Dear Friend,
 I am sensible that the Lord has visited you with his power,
 reaching to your heart in the demonstration of his own Spirit,
 and that your heart has answered and said, "`It is God`'s truth indeed.`"
-Now, in as much as God has reached to you, so it behooves you to confess him, his truth,
+Now, inasmuch as God has reached to you, so it behooves you to confess him, his truth,
 and his people before men,
 and to give up in obedience and subjection of spirit to the Lord.
 
@@ -2912,7 +2912,7 @@ He that has the Son has life and righteousness;
 but he that has not the Son has not life nor righteousness.
 And where Christ is not, there is not his righteousness, but only a notion of it,
 from apprehensions formed from the Scriptures by
-man`'s wisdom (a wisdom which should be destroyed)
+man`'s wisdom (a wisdom which should be destroyed).
 My desire for you is that your knowledge not be here, nor your standing here,
 nor your faith here, but rather in the truth and life itself.
 
@@ -3141,7 +3141,7 @@ It is better that one feel his unwillingness,
 and wait to be made willing by the Lord, than to think himself willing,
 and upon conducting his own search, judge himself to be so.
 For I have thought myself willing in several cases,
-assuming that if the Lord would have showed me his will, I should have obeyed.
+assuming that if the Lord had shown me his will, I would have obeyed.
 Nevertheless,
 I found it to be otherwise when the Lord came to
 lay the law of his Spirit of life upon me.
