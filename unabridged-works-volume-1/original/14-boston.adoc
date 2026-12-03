@@ -40,9 +40,9 @@ ____
 [quote.section-epigraph]
 ____
 I thank thee, O Father,
-Lord of heaven and earth because thou hast hid these things from the wise and prudent,
+Lord of heaven and earth, because thou hast hid these things from the wise and prudent,
 and hast revealed them unto babes.
-Even so Father; for so it seemed good in thy sight.
+Even so, Father; for so it seemed good in thy sight.
 Matt. 11:25-26
 ____
 
@@ -907,7 +907,7 @@ they lay down their argument whereupon they conclude that it is lawful for them,
 their duty, to put them to death, in these words: "`Now the commandment of God is plain,
 that he that presumes to speak lies in the name of the Lord,
 and turns people out of the way which the Lord hath commanded to walk in,
-such a one must not live, but be put to death.`" Zech. 13:3. Duet. 13:6-9. 18:20.
+such a one must not live, but be put to death.`" Zech. 13:3. Deut. 13:6-9. 18:20.
 
 [.discourse-part]
 Answer 1. By what hath been said against them,
@@ -940,12 +940,12 @@ did first receive a measure of the Spirit to write it by.
 that the governors of New England have received authority
 from the Lord to put the Quakers to death,
 if their doctrines were such as they accuse them to be.
-That of Duet. 13:6-9. is a manifest case concerning
+That of Deut. 13:6-9. is a manifest case concerning
 one that should tempt to the following of other gods,
 of the gods of the people round about, nigh or far off;
 in such a case the offender was to be stoned to death,
 ver. 10. but is this applicable to cases of doctrine?
-That of Duet. 18:20. gives a clear note how the prophet
+That of Deut. 18:20. gives a clear note how the prophet
 may be known that speaks a lie in the name of the Lord,
 and what kind of lie it is, for which he is to be put to death,
 ver. 22. but it doth not say that every man in the commonwealth of Israel,
@@ -1568,7 +1568,7 @@ the wolf breaks in, and preys upon his sheep?
 Surely the true shepherd, who knows the virtue of the sword God hath put into his hand,
 will never call to the magistrate for his sword of another nature,
 which cannot touch the wolf, the heretic, the seducer, but only flesh and blood,
-with which the minsters of Christ never wrestled nor fought.
+with which the ministers of Christ never wrestled nor fought.
 And this is not the way to preserve the hearts and consciences
 of the flock (it may perhaps strike terror into the fleshly nature);
 but their consciences are so much the more apt to be wrought upon by the doctrines,
@@ -1810,14 +1810,14 @@ The law of Moses was the rule of their outward state,
 it was the rule of the outward Israel, but not the rule of the inward Israel; no,
 not then in those days.
 
-In Duet. 29:1. Moses makes a covenant with Israel by express command from God,
+In Deut. 29:1. Moses makes a covenant with Israel by express command from God,
 besides the former covenant which he made with them in Horeb.
 And he saith,
 the commandment of this covenant is not to be looked for where the other was written,
 but in another place, in a place nearer to them; even in their mouth, and in their heart;
 there they were to read, hear, and receive the commandment of this covenant.
 "`For this commandment which I command thee this day, it is not hidden from thee,
-neither is it far off,`" Duet. 30:11. "`it is not in heaven,`" ver. 12. "`neither
+neither is it far off,`" Deut. 30:11. "`it is not in heaven,`" ver. 12. "`neither
 is it beyond the sea,`" ver. 13. "`but the word is very nigh unto thee,
 in thy mouth, and in thy heart,
 that thou mayst do it,`" ver. 14. "`and this was the way of life then.`"
@@ -2190,7 +2190,7 @@ but a sweet waiting on the Lord for every one`'s growth in their several ranks a
 ====
 
 [.blurb]
-=== Since my waiting on the LORD for the Presence and Guidance of his Spirit, in the examining the foregoing Grounds and Considerations, there came forth an appendix to _John Morton`'s_ Book, wherein are laid down some further Grounds by way of justifying of their Proceedings; which, for their Sakes, and likewise on the Behalf of the Truth and People of _God,_ I may also say somewhat to.
+=== Since my waiting on the LORD for the Presence and Guidance of his Spirit, in the examining the foregoing Grounds and Considerations, there came forth an appendix to _John Norton`'s_ Book, wherein are laid down some further Grounds by way of justifying of their Proceedings; which, for their Sakes, and likewise on the Behalf of the Truth and People of _God,_ I may also say somewhat to.
 
 [.numbered-group]
 ====
@@ -2744,7 +2744,7 @@ but yet not in an uncertain way, according to their own guessings,
 imaginations, and reasonings,
 but according to a certain interpretation and knowledge thereof;
 and in cases of difficulty the judge was to have recourse to the priest.
-Duet. 17:8, etc.
+Deut. 17:8, etc.
 And the priest, in cases of doubt, had an ordinary way of inquiring by Urim, Numb. 27.
 besides the way of inquiring by prophets, which was very common with them also. 1 Sam. 9:9.
 28:6. But now the Jews having forfeited these,
@@ -2950,7 +2950,7 @@ and bound up in bundles for the burning, in the day of his harvest.
 
 Your comparisons of a gangrene, and the like, I wish you knew how to apply.
 The power of God`'s truth in the spirits of his people is no gangrene;
-but the form without the power is a gangrene, and, like Pharoah`'s lean cattle,
+but the form without the power is a gangrene, and, like Pharaoh`'s lean cattle,
 soon eats up the fat.
 And he who has lost his own tenderness and freshness,
 soon turns persecutor of such as remain tender, and seek to preserve their freshness.
@@ -3161,7 +3161,7 @@ and bring about good to us thereby;
 and we pity and pray for all who know not what they do; blessing the Lord our God,
 who accounteth us worthy to suffer for his name`'s sake,
 in bearing testimony at his command to any,
-though its should be but the least of his truths.
+though it should be but the least of his truths.
 Therefore take heed of going on in the hardness of your hearts,
 but know what a people (in the just judgment of God
 upon you) your lot hath been to persecute;
@@ -3187,7 +3187,8 @@ or made a prey of them for their conscience`' sake
 (beyond whatever was done to you here in England,
 or beyond whatever they had been like to suffer, had they stayed here in England),
 the Lord, in his day, will righteously judge.
-Ye have judged between cattle and cattle; and in that day ye will see,
+Ye have judged between cattle and cattle; the Lord also will judge between cattle and cattle:
+and in that day ye will see,
 that as his choice have been your out-casts, so your choice is rejected by him;
 and that as his spirit is the abomination of your eyes,
 so your formal way of worship is the loathing of his soul.
